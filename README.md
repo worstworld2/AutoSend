@@ -1,0 +1,1 @@
+This script lets you send emails directly from the terminal once you run it. An app password associated with your email is required though to run it. I made this script when I wanted to automate sending emails instead of relying on Gmail's UI.
